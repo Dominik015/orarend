@@ -1,0 +1,20 @@
+
+table {
+    border-collapse: collapse;
+    text-align: center;
+}
+#tr, td, th {
+border: 1px solid black;
+}
+
+tfoot {
+    background-color:rgb(255, 235, 209);
+}
+span {
+    display:flex;
+    color:brown;
+    text-align: justify;
+}
+thead {
+    background-color: lightgray;
+}
